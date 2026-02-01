@@ -1,0 +1,40 @@
+# ===== .NET / Visual Studio =====
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# ===== Build / Publish =====
+[Bb]uild/
+[Dd]ist/
+publish/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== EF Core =====
+**/Migrations/*.Designer.cs
+**/Migrations/*.Snapshot.cs
+
+# ===== App settings =====
+appsettings.Development.json
+appsettings.Local.json
+
+# ===== Docker =====
+docker-data/
+*.env
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Secrets =====
+secrets.json
